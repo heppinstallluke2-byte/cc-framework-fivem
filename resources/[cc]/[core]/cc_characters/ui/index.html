@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Capital Creed | Character Archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="app" class="screen" aria-hidden="true">
+        <section class="panel" aria-label="Character archive">
+            <header class="header">
+                <div class="crest" aria-hidden="true">CC<span>RP</span></div>
+                <div class="brand"><p class="eyebrow">CAPITAL CREED ROLEPLAY</p><h1>Character archive</h1><p class="subtitle">Your story in the capital starts here.</p></div>
+                <button id="close" class="icon-button" type="button" aria-label="Close character archive">×</button>
+            </header>
+            <div class="rule"></div>
+            <div class="toolbar">
+                <div><p class="eyebrow">YOUR IDENTITIES</p><p id="slot-count" class="slot-count">Loading your records…</p></div>
+                <button id="refresh" class="quiet-button" type="button">Refresh</button>
+            </div>
+            <p id="status" class="status" role="status" aria-live="polite"></p>
+            <section id="character-list" class="character-list" aria-label="Saved characters"></section>
+            <section class="create-section">
+                <div class="section-heading"><div><p class="eyebrow">NEW IDENTITY</p><h2>Create a character</h2></div><span class="section-mark">01 / 02</span></div>
+                <form id="create-form" autocomplete="off">
+                    <div class="form-grid">
+                        <label>First name<input name="first_name" maxlength="30" required placeholder="e.g. Arthur"></label>
+                        <label>Last name<input name="last_name" maxlength="30" required placeholder="e.g. Shelby"></label>
+                        <label>Date of birth<input name="date_of_birth" type="date" min="1900-01-01" max="2008-12-31" required></label>
+                        <label>Sex<select name="sex" required><option value="">Choose one</option><option value="male">Male</option><option value="female">Female</option></select></label>
+                        <label>Character slot<select id="slot-select" name="slot" required></select></label>
+                        <label class="wide">Nationality<input name="nationality" maxlength="50" value="British" required></label>
+                    </div>
+                    <div class="form-footer"><p>New characters arrive at Los Santos International Airport.</p><button id="create-button" class="gold-button" type="submit">Create character <span aria-hidden="true">→</span></button></div>
+                </form>
+            </section>
+            <footer class="footer"><span>CAPITAL CREED RP</span><span>UK ROLEPLAY · LONDON</span></footer>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

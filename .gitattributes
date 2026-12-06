@@ -1,0 +1,14 @@
+*.lua text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.sql text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.xml text eol=lf
+*.cfg text eol=lf
+*.csv text eol=lf
+*.ini text eol=lf

@@ -1,0 +1,216 @@
+{
+    "leds": [{
+            "Extras": [
+                1,
+                2
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                1,
+                2
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                3,
+                4
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                3,
+                4
+            ],
+            "Milliseconds": 75
+        }
+    ],
+    "btp": [{
+            "Extras": [
+                1,
+                2
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                1,
+                2
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                3,
+                4
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                3,
+                4
+            ],
+            "Milliseconds": 75
+        }
+    ],
+    "rotator": [{
+            "Extras": [
+                1
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                2
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                3
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                4
+            ],
+            "Milliseconds": 75
+        }
+    ],
+    "mpu": [{
+            "Extras": [
+                1
+            ],
+            "Milliseconds": 75
+        },
+        {
+            "Extras": [
+                2
+            ],
+            "Milliseconds": 75
+        }
+    ],
+    "lfbtl": [{
+        "Extras": [
+            1
+        ],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [
+            4
+        ],
+        "Milliseconds": 75
+    }
+    ],
+    "21cellvan": [{
+        "Extras": [
+            1,
+            2,
+            5
+        ],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [
+            1,
+            2,
+            5
+        ],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [
+            3,
+            4,
+            6
+        ],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [
+            3,
+            4,
+            6
+        ],
+        "Milliseconds": 75
+    }
+    ],
+    "lfbrover": [{
+        "Extras": [
+            1,
+            2,
+            6
+        ],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [
+            1,
+            2,
+            6
+        ],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [
+            3,
+            4,
+            5
+        ],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [],
+        "Milliseconds": 75
+    },
+    {
+        "Extras": [
+            3,
+            4,
+            5
+        ],
+        "Milliseconds": 75
+    }
+    ],
+    "jcb": [{
+        "Extras": [
+            5
+        ],
+        "Milliseconds": 200
+    }
+]
+}

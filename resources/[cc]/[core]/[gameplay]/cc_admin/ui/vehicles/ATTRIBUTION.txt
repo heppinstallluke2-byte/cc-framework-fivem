@@ -1,0 +1,47 @@
+Vehicle catalogue photography attribution
+
+These are real reference photographs displayed by fleet category. They are not photographs of the individual WL-Vehicles add-on models.
+
+land.jpg
+Title: Normal car normal street in London (7473440466)
+Author: Ben (Benoit cars)
+Source: https://commons.wikimedia.org/wiki/File:Normal_car_normal_street_in_london_(7473440466).jpg
+License: Creative Commons Attribution-ShareAlike 2.0 Generic (CC BY-SA 2.0)
+Changes: Wikimedia thumbnail rendition (960 px wide); cropped by the UI using object-fit: cover.
+
+police.jpg
+Title: Police car in London in September 2018, photo 12
+Author: Hma6112
+Source: https://commons.wikimedia.org/wiki/File:Police_car_in_London_in_september_2018_-_V%C3%A9hicule_de_police_%C3%A0_Londres_en_septembre_2018_12.jpg
+License: Creative Commons CC0 1.0 Universal Public Domain Dedication
+Changes: Wikimedia thumbnail rendition (960 px wide); cropped by the UI using object-fit: cover.
+
+nhs.jpg
+Title: WMAS Ambulance
+Author: Jpdfive
+Source: https://commons.wikimedia.org/wiki/File:WMAS_Ambulance.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+Changes: Wikimedia thumbnail rendition (960 px wide); cropped by the UI using object-fit: cover.
+
+air.jpg
+Title: UK Police Helicopter
+Author: Dunpharlain
+Source: https://commons.wikimedia.org/wiki/File:UK_Police_Helicopter.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+Changes: Wikimedia thumbnail rendition (960 px wide); cropped by the UI using object-fit: cover.
+
+sea.jpg
+Title: Police boat on River Thames
+Author: John K Thorne
+Source: https://commons.wikimedia.org/wiki/File:POLICE_BOAT_RIVER_THAMES.jpg
+License: Creative Commons CC0 1.0 Universal Public Domain Dedication
+Changes: Wikimedia thumbnail rendition (960 px wide); cropped by the UI using object-fit: cover.
+
+CC BY-SA 2.0 license: https://creativecommons.org/licenses/by-sa/2.0/
+CC BY-SA 4.0 license: https://creativecommons.org/licenses/by-sa/4.0/
+CC0 1.0 deed: https://creativecommons.org/publicdomain/zero/1.0/
+
+GTA model catalogue data
+Model names/display labels are based on the FiveM Docs Vehicle Models data snapshot retrieved 2026-09-23: https://fivemdocs.com/game-references/vehicle-models
+The upstream official Cfx reference is https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/
+The list has 876 entries in that snapshot; add-on models remain sourced from the installed WL-Vehicles pack.

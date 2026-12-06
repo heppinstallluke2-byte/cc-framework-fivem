@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capital Creed Inventory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="inventory" class="shell" aria-label="Capital Creed inventory">
+    <header class="topbar">
+      <div class="brand"><span class="crest">CC</span><div><strong>CAPITAL CREED</strong><small>PERSONAL INVENTORY</small></div></div>
+      <div class="character"><span class="eyebrow">CARRYING</span><strong id="weight">0.00 / 50.00 kg</strong><div class="weight-track"><i id="weight-fill"></i></div></div>
+      <button class="close" data-action="close" aria-label="Close inventory">×</button>
+    </header>
+    <nav class="tabs"><button class="tab active" data-filter="all">Pockets <b id="item-total">0</b></button><button class="tab" data-filter="consumable">Provisions</button><button class="tab" data-filter="weapon">Equipment</button><button class="tab" data-filter="item">Other</button></nav>
+    <section class="content">
+      <div class="inventory-panel">
+        <div class="section-heading"><div><span class="eyebrow">YOUR BELONGINGS</span><h1>Inventory</h1></div><input id="search" type="search" placeholder="Find an item" autocomplete="off"></div>
+        <div class="quickbar" id="quickbar"></div>
+        <div id="items" class="items" role="list"></div>
+        <div id="empty" class="empty hidden"><span>—</span><strong>No items in these pockets</strong><small>Items purchased from Capital Creed shops will appear here.</small></div>
+      </div>
+      <aside class="details-panel">
+        <div class="preview" id="preview"><div class="item-glyph">CC</div><span class="eyebrow">ITEM DETAILS</span><h2>Select an item</h2><p>Your purchased goods are stored against your active character.</p></div>
+        <div class="detail-actions" id="detail-actions"><button id="use" class="primary" disabled>Use item</button><button id="assign" class="secondary" disabled>Assign quick slot</button></div>
+        <div class="help-card"><span class="eyebrow">CAPITAL CREED</span><p>Items and quantities are saved to your character record. Quick slots use keys 1–5.</p></div>
+      </aside>
+    </section>
+    <footer><span><i class="online"></i> CHARACTER STORAGE</span><span id="status">Ready</span></footer>
+    <div id="context" class="context hidden"><button data-menu="use">Use</button><button data-menu="assign">Assign quick slot</button></div>
+    <div id="slot-modal" class="modal hidden"><div class="modal-card"><span class="eyebrow">QUICK ACCESS</span><h2>Choose a slot</h2><div id="slot-options" class="slot-options"></div><button class="secondary" data-modal-close>Cancel</button></div></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
